@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   
+
+</head>
+<body>
+    <header>
+        <div class="title-row">
+            <!--adding a tempe logo as an image to the header section-->
+            <img src="logo.png" alt="Tempe Roadway Network logo" class="logo">
+            <h1>Tempe Roadway Network Inventory</h1>    
+        </div>
+
+    <nav><a href="#">Map</a><a href="#"> About</a></nav>
+    
+</header>
+
+<main>
+    <aside class="sidebar">
+    <h2>Layers</h2>
+    <label><input type="checkbox"> Signalized Intersections</label>
+    <label><input type="checkbox"> Unsignalized Intersection</label>
+    <label><input type="checkbox"> Uncontrolled Intersections</label>
+<!--<label><input type="checkbox"> Public Parks</label>
+    <label><input type="checkbox"> Libraries</label>
+    <label><input type="checkbox"> Community centers</label>
+    <label><input type="checkbox"> Bike station</label>
+    <label><input type="checkbox"> Tree canopy</label>
+    <label><input type="checkbox"> Transit</label>
+    <label><input type="checkbox"> Lecture rooms</label>
+    <label><input type="checkbox"> Student Clinics</label>
+    <label><input type="checkbox"> Restrooms</label>
+    <label><input type="checkbox"> Restaurants</label> -->
+    
+
+    <div class="map-wrapper">
+        <div id="map"> <iframe width="425" height="350"
+             src="https://www.openstreetmap.org/export/embed?bbox=-111.97497367858888%2C33.38974288164124%2C-111.91832542419435%2C33.430796666525055&amp;layer=transportmap" 
+             style="border: 1px solid black"></iframe><br/><small>
+            <a href="https://www.openstreetmap.org/#map=14/33.41027/-111.94665&amp;layers=T">View Larger Map</a></small></div>
+        <button class="map-control">Locate me </button>
+    </div>
+
+    <h3>Data Sources</h3>
+    <ul>
+        <li><a href = "https://www.openstreetmap.org/search?query=tempe&zoom=13&minlon=-112.00321197509767&minlat=33.36766756020911&maxlon=-111.848201751709&maxlat=33.44719842307763#map=13/33.40571/-111.92004"
+            target="_blank">Open Street Map
+        </a></li>
+        <li>Tempe Open Data</li>
+        <li>Maricopa Association of Government</li>
+        <li>ADOT</li>
+    </ul>
+    
+
+    </aside>
+  
+</main>
+
+
+ 
+
+<footer><p>Tempe Roadway Network Inventory - Created by Jennifer Yawa Lavoe</p></footer>
+
+
+
+
+
+</body>
+</html>
