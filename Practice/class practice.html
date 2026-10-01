@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    
+<style>
+    h1{color: orange; 
+        margin-left: 30px;
+    }
+    </style>
+
+    <link rel="stylesheet" href="styles.css"> <!--this links the styles.css file to the html file-->
+</head>
+
+<body>
+
+    <h1>Welcome to Web GIS</h1>
+
+    <div class="station-card">
+        <h3>Phoenix Sky Harbor (PHX)</h3>
+        <p>
+            33.43° N, 112.01° W<br>
+            114°F with an Extreme Heat Warning in effect.
+        </p>
+    </div>
+
+    <h1>United States</h1>
+    <h2>Arizona</h2>
+    <h3>Maricopa County</h3>
+    <h4>Tempe</h4>
+    <h5>ASU Tempe Campus</h5>
+    <h6>COOR Hall </h6>
+    
+    <p>COOR Hall is where GIS498/598 meets, in room 5505</p>
+
+    <p>
+        Phoenix City Hall<br>
+        200 W Washington St<br>
+        Phoenix, AZ 85003
+    </p>
+
+<p>The pre tag keeps every space and line break:</p>
+<pre>
+    {
+        "type": "Feature",
+        "geometry":{ "point",
+        "coordinate": [-112.01, 33.43]
+    },
+    "properties": {"name": "Phoenix Sky Habor"}
+    }
+</pre>
+
+<h3>Using the Shade finder map</h3>
+<!--This is a comment. It will not be displayed.-->
+
+<ol><!--The ol tag is for ordered list and ul for unordered list-->
+<li>Turn on layers:
+    <ul>
+        <li><strong>Cooling center</strong></li>
+        <li>Hydration sataions</li>
+    </ul>
+</li>
+<li>Click a point to see its hours.</li>
+<li>Hours change in summer, so <em> call ahead</em>.</li>
+</ol>
+
+<img src="C:\Users\jenni\OneDrive\Desktop\Folders\ASU\Fall 2026\WebGIS\WebGIS-jlavoe\Practice\Images\map.png" alt="map">
+
+<form>
+<h2>Mapata sign-up</h2>
+<p><label>Name<input type="text" name="name"></label></p>
+<p><label>Hours you can map<input type="number" name="hours"></label></p>
+<p>Mapped before?
+    <label><input type="radio" name="before" value="yes">Yes</label>
+    <label><input type="radio" name="before" value="no">No</label>
+</p>
+   
+<p><label><input type="checkbox" name="osm">I have an openstreet map account</label></p>
+<p><label>City
+        <select name="city">
+        <option>Tempe</option>
+        <option>Phoenix</option>
+        </select>
+</label></p>
+<p><label>what should we map?<br>
+    <textarea name="ideas"></textarea>
+</label></p>
+<button type="submit">Sing up</button>
+</form>
+
+<h1 style="color:orangered; margin-left: 30px;">Phoenix</h1>
+<p>summer highs often pass 110°F</p>
+
+<!--For internal css experiment, the css is embeded in the header section-->
+
+<h1>Phoenix</h1>
+<p>Summer highs are often pass 110°F</p>
+
+<h1 style="color:teal; margin-left: 30px;">Phoenix</h1>
+<p>Summer highs often climb pass 110°F</p>
+<h1>Grand Canyon</h1>
+<p>The Colorado River carved it over millions of years ago.</p>
+
+
+<h1 id="page-title">Arizona park</h1>
+<ul id="park-list">
+    <li class="park">Grand Canyon</li>
+    <li class="park">Saguaro</li>
+    <li class="park">Petrified forest</li>
+    <li class="monument">Mountezuma Castle</li>
+</ul>
+<p>plan a trip with the <a href="https://www.nps.gov">National Park Service</a>.</p>
+
+
+<iframe>
+    title= "Downtown Phoenix on Open Sreet Map"
+    src="https"
+
+</iframe>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

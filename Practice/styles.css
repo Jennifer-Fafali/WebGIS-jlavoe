@@ -1,0 +1,44 @@
+.station-card {
+    width: 18em;
+    border: 1px solid #8C1D40;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+    padding: 8px 12px;
+    background-image: linear-gradient(180deg, #fff7bc, #fec44f 40%, #fe9929);
+}
+h1{
+    color: orangered;
+    margin-left: 30px;
+}
+
+body{
+    font-family: Ariel, sans-serif;
+}
+
+li{
+line-height:1.5;
+}
+
+a {
+    color: teal;
+}
+
+.park{
+    color: darkgreen;
+}
+
+.monument{
+    color: sienna;
+}
+
+a:hover{
+    color:darkorange;
+}
+
+#page-title{
+    color: gray;
+}
+
+#park-list{
+    color: violet;
+}
+
