@@ -8,14 +8,39 @@
     <script src="js/app.js" defer></script>
 </head>
 <body>
-    <h1>Papago Park Loop</h1>
-    <p id="tota"> </p>
+    <header>
+        <div class="title-row"> 
+            <h1>Hayden Butte Trail</h1>
+        </div>
+        
+    </header>
+    
+    <main>
+    
 
-    <h2> Station Report</h2>
-    <p><labe for = "site"> Site name</labe><input type ="text", id="Site", value="Ranger station"></p>
-    <p><label for="hours"> Hours open</label><input type="number" id="hours" value="3"></p>
-    <p><label for="temp"> Temperature &deg;F</label><input type="number" id="temp" value="108"></p>
-    <button id="go">Build the report</button>
-    <p id="report"></p>
+    <aside class="sidebar">
+        <p id="total"> </p>
+         <h2> Station Report</h2>
+        <p><labe for = "site"> Site name</labe><input type ="text", id="Site", value="Hayden Butte Trailhead Station"></p>
+        <p><label for="hours"> Hours open</label><input type="number" id="hours" value="3"></p>
+        <p><label for="temp"> Temperature &deg;F</label><input type="number" id="temp" value="108"></p>
+        <button id="go">Build the report</button>
+        <p id="report"></p>
+
+    </aside>
+    <div class="map-wrapper">
+        <div id="map">
+            <iframe 
+            src="https://www.openstreetmap.org/export/embed?bbox=-111.94018107145465%2C33.42460898091183%2C-111.93310003965533%2C33.43004413662483&amp;layer=mapnik" 
+            ></iframe>
+        
+        </div>
+            
+    </div>
+
+    </main>
+    
+
+  
 </body>
 </html>
