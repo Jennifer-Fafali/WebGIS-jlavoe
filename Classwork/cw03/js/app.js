@@ -5,7 +5,7 @@ const totalMiles = segment1 + Segment2 + segment3;
 document.querySelector('#total').textContent = 'The trail is ' + totalMiles + ' miles long';
 console.log('totalMiles:', totalMiles);
 
-
+// setting a threshold for extreme heat
 const HEAT_THRESHOLD = 100;
 
 document.querySelector('#go').addEventListener('click', function() {
