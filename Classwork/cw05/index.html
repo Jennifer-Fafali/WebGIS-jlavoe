@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>PHOENIX SHADE FINDER</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" ></script>
+    <link rel="stylesheet", href=" https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet", href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+   <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header> 
+        <div class="title-row">
+            <!--adding a tempe logo as an image to the header section-->
+            <img src="logo.png" alt="Tempe Roadway Network logo" class="logo">
+            <h1>Tempe Roadway Network Inventory</h1>    
+        </div>   
+    <nav><a href="#">Map</a><a href="#"> About</a></nav>  
+</header>
+
+<main>
+    <aside class="sidebar">
+    <h2>Layers</h2>
+    <label><input type="checkbox" data-layer="centers" checked> Cooling Centers</label>
+    <label><input type="checkbox" data-layer="hydration"> Hydration Stations</label>
+    <label><input type="checkbox" data-layer="stops"> Rail stops</label>
+    <label><input type="checkbox" data-layer="cities"> Cities</label>
+
+    <h2>Selected</h2>
+    <p id = "selected">Click a site.</p>
+    
+    </aside>
+    
+    <div class="map-wrapper">
+            <div id ="map"></div>
+            <button class="map-control" id="locate">Locate me</button>
+    </div>
+  
+</main>
+
+
+ 
+
+<footer><p>Tempe Roadway Network Inventory - Created by Jennifer Yawa Lavoe</p></footer>
+
+
+
+
+
+</body>
+</html>
