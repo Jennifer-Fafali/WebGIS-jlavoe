@@ -27,5 +27,5 @@ SELECT json_build_object(
 'geometry', ST_AsGeoJSON(geom)::json,
 'properties', json_build_object('name', name, 'county', county,
 'pop_2020', pop_2020)
-)) FROM cities;
-) FROM rail_stations;
+))
+)  FROM cities;
