@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Traffic Accidents in Great Britain</title>
+
+      
+
     <style>
             html,
             body {
@@ -17,6 +20,8 @@
         <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
         <script src="https://js.arcgis.com/4.34/"></script>
         <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+
+        <script src="arcgis-key.js"></script>
 </head>
 <body>
     <arcgis-map 
@@ -28,7 +33,7 @@
     </arcgis-map>
     <script type="module">
         const esriConfig = await $arcgis.import("@arcgis/core/config.js");
-       // esriConfig.api = "YOUR_API_KEY";
+       // if (window.ARCGIS_API_KEY) esriConfig.apiKey = window.ARCGIS_API_KEY;
        const map = document.querySelector("arcgis-map");
        map.addEventListener("arcgisViewReadyChange", (event)=> {
         map.addEventListener("arcgisViewClick", (event)=>{
@@ -37,7 +42,7 @@
                 map.basemap ="dark-gray-3d";
             }
             else {map.basemap = "gray-3d";
-                
+
              }
             
         });

@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Legend component card style | Sample | ArcGIS Maps SDK for JavaScript</title>
 
+      <script src="arcgis-key.js"></script>
+
     <!-- this script loads the Calcite components from CDN used for arcgGIS interface element-->
         <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
 
@@ -45,7 +47,7 @@
 
     <!-- Adds zoom-in and zoom-out controls to the top-left corner of the map -->
       <arcgis-zoom slot="top-left"></arcgis-zoom>
-      
+
       <!--Adds a legend to the bottom-left corner of the map.
           The legend style displays the legend using a card-style layout-->
       <arcgis-legend legend-style="card" slot="bottom-left"></arcgis-legend>
@@ -54,7 +56,7 @@
     <!-- Imports the ArcGIS configuration module for configuring the API key  -->
     <script type="module">
         const esriConfig = await $arcgis.import("@arcgis/core/config.js");
-       // esriConfig.api= "YOUR_API_KEY";
+       // if (window.ARCGIS_API_KEY) esriConfig.apiKey = window.ARCGIS_API_KEY;
     </script>
 
     
