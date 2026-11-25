@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legend component card style | Sample | ArcGIS Maps SDK for JavaScript</title>
+
+    <!-- this script loads the Calcite components from CDN used for arcgGIS interface element-->
+        <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+
+    <!-- Loads the ArcGIS Maps SDK for JavaScript so the webpage can use arcGIS mapping functionalities -->
+    <script type="module" src="https://js.arcgis.com/5.2/"></script>
+
+    <!-- Load arcGIS Map web components such as arcgis-map and other anciliary components like arcgis-zoom, arcgis-legend, etc-->
+    <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+
+    <!--In the css below, the html,body element sets a new margin style to 0, removing the default margin. 
+    the arcgis-map element sets arcGIS map to fill the full height of the browser window-->
+        <style>
+      html,
+      body {
+        margin: 0;
+        
+      }
+
+      arcgis-map {
+        display:block;
+        height: 100vh;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--the argis-map tag displays the main ArcGIS map view
+        item-id identifies the ArcGIS Online web map that will be displayed
+      basemap sets the background map style to gray-vector.
+      zoom controls the initial zoom level of the map.
+      center sets the initial longitude and latitude where the map will be centered
+        -->
+    <arcgis-map 
+    item-id="10f5128431d44f9180d9936834100ac5" 
+    basemap="gray-vector" 
+    zoom="8" 
+    center="-99.17, 19.4">
+
+    <!-- Adds zoom-in and zoom-out controls to the top-left corner of the map -->
+      <arcgis-zoom slot="top-left"></arcgis-zoom>
+      
+      <!--Adds a legend to the bottom-left corner of the map.
+          The legend style displays the legend using a card-style layout-->
+      <arcgis-legend legend-style="card" slot="bottom-left"></arcgis-legend>
+    </arcgis-map>
+
+    <!-- Imports the ArcGIS configuration module for configuring the API key  -->
+    <script type="module">
+        const esriConfig = await $arcgis.import("@arcgis/core/config.js");
+       // esriConfig.api= "YOUR_API_KEY";
+    </script>
+
+    
+</body>
+</html>
